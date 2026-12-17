@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <link rel="stylesheet" href="./css/menu.css">
+    <script src="./js/menu.js" defer></script>
+</head>
+<!--Evento es chaged-->
+
+<body>
+    <section>
+        <div>
+            <h1>Opciones menu del dia </h1>
+        </div>
+        <div class="plato1">
+            <select id="primerPlato">
+                <option value="0">Elige el primer plato</option>
+                <option value="3.50">Macarrone con tomatico</option>
+                <option value="4.20">Lentejas</option>
+                <option value="5.60">Cocido Montañes</option>
+            </select>
+            <img src="./imagenesMenu/default.jpg" alt="" class="visible">
+            <img src="./imagenesMenu/macarrones.jpg" alt="">
+            <img src="./imagenesMenu/lentejas.jpg" alt="">
+            <img src="./imagenesMenu/cocido.jpg" alt="">
+        </div>
+        <div class="plato2">
+            <select id="segundoPlato">
+                <option value="0">Elige el segundo plato</option>
+                <option value="2.50">Filete con patatas</option>
+                <option value="4.90">Solomillo en salsa</option>
+                <option value="3.60">Lubina con ensalada</option>
+            </select>
+            <img src="./imagenesMenu/default.jpg" alt="" class="visible">
+            <img src="./imagenesMenu/filete.jpg" alt="">
+            <img src="./imagenesMenu/solomillo.jpg" alt="">
+            <img src="./imagenesMenu/lubina.jpg" alt="">
+        </div>
+        <div class="plato3">
+            <select id="postre">
+                <option value="0">Elige el segundo plato</option>
+                <option value="1.60">Helado</option>
+                <option value="2.00">Natillas</option>
+                <option value="2.20">Arroz con leche</option>
+            </select>
+            <img src="./imagenesMenu/default.jpg" alt="" class="visible">
+            <img src="./imagenesMenu/helado.jpg" alt="">
+            <img src="./imagenesMenu/natillas.jpg" alt="">
+            <img src="./imagenesMenu/arroz.jpg" alt="">
+
+        </div>
+        <div class="pago">
+            <input type="checkbox" id="descuento">
+            <label>Consigue un 10% de descuento !!</label>
+            <input type="button" value="!A Comer¡" id="btnPagos">
+
+        </div>
+        <div class="pago">
+            <p id="resultado"></p>
+        </div>
+    </section>
+</body>
+
+</html>

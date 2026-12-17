@@ -1,0 +1,66 @@
+* {
+    margin: 0;
+    padding: 0;
+    background-color: white;
+}
+
+section {
+    margin: auto;
+    margin-top: 5%;
+    width: 40%;
+    height: 60%;
+    background-color: pink;
+}
+
+h1 {
+    margin: auto;
+    background-color: pink;
+}
+
+div {
+    margin: auto;
+    top: 10%;
+    bottom: 10%;
+    width: 60%;
+    display: flex;
+    justify-content: space-between;
+    height: auto;
+    text-align: center;
+    background-color: pink;
+}
+
+div select {
+    left: 10%;
+    background-color: white;
+    color: black;
+    width: 30%;
+    height: 20%;
+    margin-top: 10%;
+}
+
+div img {
+    width: 20%;
+    height: 30%;
+    background-color: white;
+    display: none;
+}
+
+div .visible {
+    display: block;
+    margin-top: 5%;
+}
+
+.pago {
+    margin-top: 5%;
+}
+
+.pago label {
+    background-color: pink;
+}
+
+.pago p {
+    text-align: center;
+    width: 100%;
+    background-color: pink;
+    margin-bottom: 5%;
+}
